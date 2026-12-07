@@ -2,6 +2,10 @@
 
 # Laravel Go WooCommerce
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-woocommerce?style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-woocommerce/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-woocommerce/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-woocommerce/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-go-woocommerce?style=flat-square)](LICENSE.md)
+
 [WooCommerce REST API v3](https://woocommerce.github.io/woocommerce-rest-api-docs/) client for [Laravel for Go](https://go.laravel.com): products, variations, categories, tags, orders, order notes, refunds, customers, coupons, webhooks, taxes, payment gateways, shipping zones, reports, system status and batch writes.
 
 Go port of [jeffersongoncalves/laravel-woocommerce](https://github.com/jeffersongoncalves/laravel-woocommerce).
